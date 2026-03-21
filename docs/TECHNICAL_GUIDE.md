@@ -9,7 +9,14 @@ It reads a `.http` file, parses one or more request blocks, resolves variables f
 
 ## 2) Installation
 
-### Install
+Clone the repository
+
+```bash
+git clone git@github.com:duydo77/d2client.git
+cd d2client
+```
+
+Install
 
 ```bash
 cargo install --path .
