@@ -1,4 +1,3 @@
-
 # AI Implementation Blueprint: d2client CLI
 
 **Project Name:** `d2client`
@@ -15,7 +14,7 @@ The AI must initialize the project with the following `Cargo.toml` configuration
 
 **Ini, TOML**
 
-```
+```toml
 [package]
 name = "d2client"
 version = "0.1.0"
@@ -50,7 +49,7 @@ The AI must implement these core types in `src/core/types.rs`. These act as the 
 
 **Rust**
 
-```
+```rust
 use std::collections::HashMap;
 
 pub enum Protocol { HTTP, GRPC, WEBSOCKET }
